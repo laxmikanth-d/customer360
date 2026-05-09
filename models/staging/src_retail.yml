@@ -1,0 +1,28 @@
+version: 2
+
+sources:
+  - name: seeds
+    schema: main
+    tables:
+      - name: raw_customers
+        columns: 
+          - name: id
+            tests: 
+              - unique
+              - not_null
+          - name: email
+            tests:
+              - not_null
+      - name: raw_orders
+        columns:
+          - name: id
+            tests:
+              - unique
+              - not_null
+          - name: customer_id
+            tests:
+              - not_null
+              - relationships:
+                  to: ref('raw_customers')
+                  field: id
+      - name: raw_products

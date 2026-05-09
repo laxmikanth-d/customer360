@@ -1,0 +1,5 @@
+id,customer_id,order_date,status,amount
+101,1,2026-01-01,completed,50.00
+102,1,2026-01-05,completed,150.00
+103,2,2026-02-01,completed,20.00
+104,3,2026-03-01,pending,100.00
